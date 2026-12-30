@@ -1,7 +1,9 @@
 package chapter6.collections;
 
 import java.util.ArrayList;
+import java.util.HashSet;
 import java.util.List;
+import java.util.Set;
 
 public class TestArrayList2 {
 
@@ -9,6 +11,16 @@ public class TestArrayList2 {
 		List<String> list = new ArrayList<>();
 		addValues(list);
 		printValues(list);
+		
+		Set<String> mySet = new HashSet<String>();
+		mySet.add("hello");
+		mySet.add("java");
+		mySet.add("hello");
+		mySet.add("spring");
+		for (String value : mySet) {
+			System.out.println(value);
+			
+		}
 	}
 	
 	public static void  addValues(List<String> values) {
